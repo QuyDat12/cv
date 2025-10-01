@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+        :root {
+            --primary-color: #4f46e5; /* Màu Tím Sáng */
+            --secondary-bg: #f3f4f6; /* Nền xám nhạt */
+            --text-dark: #1f2937;
+            --text-medium: #4b5563;
+            --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        body {
+            background-color: var(--secondary-bg);
+            font-family: 'Inter', sans-serif;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* 2. Thiết lập bố cục 2 CỘT CHÍNH */
+        .container {
+            width: 100%;
+            max-width: 1100px;
+        }
+
+        .main-body {
+            margin-top: 30px;
+        }
+
+        .row {
+            display: grid;
+            gap: 30px; /* Khoảng cách giữa 2 cột */
+            grid-template-columns: 1fr; /* Mặc định mobile: 1 cột */
+        }
+
+        @media (min-width: 640px) { /* Áp dụng cho màn hình sm trở lên */
+            .row {
+                /* Tỉ lệ 1:2 (33.33% và 66.67%) */
+                grid-template-columns: 1fr 2fr; 
+            }
+        }
+        
+        .col-left { grid-column: 1 / 2; }
+        .col-right { grid-column: 2 / 3; }
+        
+        /* 3. Thẻ Card */
+        .card {
+            background-color: #ffffff;
+            border: none;
+            border-radius: 1rem;
+            box-shadow: var(--card-shadow);
+            margin-bottom: 30px;
+            height: fit-content;
+        }
+
+        .card-body {
+            padding: 25px;
+        }
+        
+        /* 4. Thẻ Profile Cột Trái */
+        .bg-primary { background-color: var(--primary-color) !important; }
+        .text-secondary { color: var(--primary-color) !important; font-weight: 600; margin-bottom: 5px; font-size: 15px;}
+        .text-muted { color: var(--text-medium) !important; font-size: 14px;}
+
+        /* --- CHỈNH SỬA 1: Căn giữa ảnh đại diện --- */
+        .d-flex.flex-column.items-center.text-center {
+            /* Đảm bảo nội dung luôn căn giữa */
+            align-items: center; 
+        }
+
+        .rounded-circle { border-radius: 50%; }
+        .p-1 { padding: 4px !important; }
+        .rounded-circle.p-1 {
+            border: 3px solid var(--primary-color);
+            box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.2); 
+            /* Căn chỉnh ảnh: Xóa width cố định trên thẻ <img> và dùng max-width ở đây */
+            max-width: 110px; 
+            /* Đảm bảo ảnh luôn nằm giữa nếu có flex/grid container */
+            margin-left: auto;
+            margin-right: auto;
+        }
+        /* --- KẾT THÚC CHỈNH SỬA 1 --- */
+
+
+        /* 5. Liên kết Xã hội */
+        .list-group { list-style: none; padding: 0; margin: 0; }
+        .list-group-item {
+            display: flex;
+            /* Đảm bảo các item wrap nếu nội dung link quá dài */
+            flex-wrap: wrap; 
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+            transition: background-color 0.2s;
+        }
+        .list-group-item:hover { background-color: #f9f9fc; border-radius: 5px; padding: 12px 10px; }
+
+        /* --- CHỈNH SỬA 2: Mở rộng nội dung link --- */
+        .list-group-item h6 {
+            /* Giữ icon và tên dịch vụ */
+            flex-grow: 0; 
+            margin-right: 10px; /* Thêm khoảng cách nhẹ */
+            white-space: nowrap; /* Đảm bảo tên dịch vụ không bị ngắt dòng */
+        }
+        .text-link-value {
+            /* Cho phép phần giá trị link chiếm hết phần còn lại */
+            flex-grow: 1; 
+            text-align: right;
+            /* Cho phép ngắt dòng nếu link quá dài */
+            word-break: break-all; 
+        }
+        /* --- KẾT THÚC CHỈNH SỬA 2 --- */
+
+
+        /* 6. Chi tiết Cột Phải */
+        .row-detail {
+            display: flex;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+        .label-col { 
+            width: 25%;
+            padding-right: 15px;
+        }
+        .value-col {
+            width: 75%;
+            color: var(--text-medium);
+        }
+        .text-detail {
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+        
+        /* Kỹ năng */
+        .skill-label {
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        /* Tiến trình */
+        .progress {
+            height: 6px;
+            overflow: hidden;
+            background-color: #e5e7eb;
+            border-radius: 3px;
+            margin-bottom: 20px;
+        }
+        .progress-bar {
+            height: 100%;
+            transition: width 0.6s ease;
+            border-radius: 3px;
+        }
+        .bg-danger { background-color: #ef4444 !important; }
+        .bg-success { background-color: #10b981 !important; }
+        .bg-warning { background-color: #f59e0b !important; }
+        .bg-info { background-color: #0ea5e9 !important; }

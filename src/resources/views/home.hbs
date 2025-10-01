@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hồ Sơ Cá Nhân</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/css/cv.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-body">
+            <div class="row"> 
+                
+                <!-- Cột Trái (Avatar và Thông tin cơ bản) -->
+                <div class="col-left"> 
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex flex-column items-center text-center">
+                                <!-- Ảnh đại diện - ĐÃ XÓA width="110" để CSS quản lý -->
+                                <img src="https://placehold.co/120x120/4f46e5/ffffff?text=AVATAR" 
+                                     alt="Profile Avatar" 
+                                     class="rounded-circle p-1 bg-primary" 
+                                     onerror="this.onerror=null;this.src='https://placehold.co/120x120/737373/ffffff?text=Avatar';"
+                                >
+                                <div class="mt-3">
+                                    <h4>Nguyễn Bá Quý Đạt</h4>
+                                    <p class="text-secondary mb-1">Full Stack Developer</p>
+                                </div>
+                            </div>
+                            <hr class="my-4">
+                            <!-- Danh sách liên hệ/mạng xã hội -->
+                            <ul class="list-group list-group-flush">
+                                <!-- Link Website (Đã thêm link dài để kiểm tra ngắt dòng) -->
+                                <li class="list-group-item justify-between flex-wrap">
+                                    <h6>
+                                        <!-- Icon Globe -->
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-inline"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>Link github
+                                    </h6>
+                                    <!-- Thử nghiệm với một URL dài hơn -->
+                                    <span class="text-link-value text-muted">https://github.com/QuyDat12</span>
+                                </li>
+                                <!-- Các link còn lại giữ nguyên -->
+                                <li class="list-group-item justify-between flex-wrap">
+                                    <h6>
+                                        <!-- Icon Github -->
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-inline"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>Github
+                                    </h6>
+                                    <span class="text-link-value text-muted">QuyDat12</span>
+                                </li>
+                                <li class="list-group-item justify-between flex-wrap">
+                                    <h6>
+                                        <!-- Icon Facebook -->
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-inline text-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>Facebook
+                                    </h6>
+                                    <span class="text-link-value text-primary">Nguyễn Bá Quý Đạt</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Cột Phải (Tóm tắt/Thông tin chi tiết) -->
+                <div class="col-right">
+                    <div class="card card-summary">
+                        <div class="card-body">
+                            <h5 class="d-flex align-items-center mb-4">Thông tin Cơ bản và Liên hệ</h5>
+                            
+                            <!-- Dữ liệu cơ bản -->
+                            <div class="row-detail">
+                                <div class="label-col"> <h6 class="mb-0">Họ và Tên</h6> </div>
+                                <div class="value-col text-detail"> Nguyễn Bá Quý Đạt </div>
+                            </div>
+                            <div class="row-detail">
+                                <div class="label-col"> <h6 class="mb-0">Email</h6> </div>
+                                <div class="value-col text-detail"> 22T1020055@husc.edu.vn</div>
+                            </div>
+                            <div class="row-detail">
+                                <div class="label-col"> <h6 class="mb-0">Phone</h6> </div>
+                                <div class="value-col text-detail"> 0971929459 </div>
+                            </div>
+                            <div class="row-detail">
+                                <div class="label-col"> <h6 class="mb-0">Địa chỉ</h6> </div>
+                                <div class="value-col text-detail"> Thành phố Huế, Thừa Thiên Huế </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                    <!-- Phần Kỹ năng -->
+                    <div class="card mt-4">
+                        <div class="card-body">
+                            <h5 class="d-flex align-items-center mb-3">Kỹ năng & Dự án Tiêu biểu</h5>
+                            
+                            <p class="skill-label">Web Design</p>
+                            <div class="progress">
+                                <div class="progress-bar bg-primary" style="width: 80%"></div>
+                            </div>
+                            <p class="skill-label">Mobile Template</p>
+                            <div class="progress">
+                                <div class="progress-bar bg-warning" style="width: 55%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

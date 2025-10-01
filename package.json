@@ -1,0 +1,31 @@
+{
+  "name": "cv",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/quydat2004/22T1020055_CV#readme",
+  "bugs": {
+    "url": "https://github.com/quydat2004/22T1020055_CV/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quydat2004/22T1020055_CV.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "nodemon src/index.js",
+    "watch":"sass --watch src/resources/scss/style.scss src/public/css/cv.css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3"
+  },
+  "devDependencies": {
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.10",
+    "sass": "^1.93.2"
+  }
+}
